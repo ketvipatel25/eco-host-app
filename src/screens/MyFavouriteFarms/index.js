@@ -16,7 +16,7 @@ const MyFavouriteFarms = () => {
           flexDirection: 'row',
           alignItems: 'center',
           marginTop: hp(22),
-          marginLeft: wp(18),
+          marginHorizontal: wp(18),
         }}>
         <TouchableOpacity onPress={() => navigation.goBack()}>
           <Arrow_icon />
@@ -24,8 +24,8 @@ const MyFavouriteFarms = () => {
         <View style={{flex: 1, alignItems: 'center'}}>
           <Text
             style={{
-              fontSize: fontSize(15),
-              fontFamily: fontFamily.poppins400,
+              fontSize: fontSize(16),
+              fontFamily: fontFamily.poppins500,
               color: '#000000',
             }}>
             My Favourite Farms

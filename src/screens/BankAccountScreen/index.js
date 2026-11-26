@@ -10,6 +10,7 @@ import {
   HomeIcon,
   images,
   ModeIcon,
+  RightGrey,
   RightIcon,
   Visa,
 } from '../../assets';
@@ -24,7 +25,8 @@ const BankAccountScreen = () => {
           flexDirection: 'row',
           alignItems: 'center',
           marginTop: hp(23),
-          marginLeft: wp(18),
+          marginHorizontal: wp(18),
+          // backgroundColor: 'pink',
         }}>
         <TouchableOpacity onPress={() => navigation.goBack()}>
           <Arrow_icon />
@@ -44,15 +46,16 @@ const BankAccountScreen = () => {
       <View
         style={{
           width: '100%',
-          borderWidth: 0.8,
-          borderColor: '#E3E3E3',
+          // borderWidth: 0.8,
+          height: hp(1),
+          backgroundColor: '#E3E3E3',
           marginTop: hp(21),
         }}
       />
       <ScrollView
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
-          paddingBottom: hp(70),
+          paddingBottom: hp(63),
         }}>
         <View
           style={{
@@ -113,13 +116,14 @@ const BankAccountScreen = () => {
             </Text>
           </View>
 
-          <View
+          <Touchable
             style={{
               width: wp(142),
               // height: hp(32),
               paddingVertical: wp(8),
               backgroundColor: '#FFFFFF',
-              borderRadius: wp(30),
+              // borderRadius: wp(30),
+              borderRadius: hp(30),
               alignItems: 'center',
               justifyContent: 'center',
               marginTop: hp(13),
@@ -128,12 +132,12 @@ const BankAccountScreen = () => {
             <Text
               style={{
                 fontSize: fontSize(12),
-                fontFamily: fontFamily.poppins900,
+                fontFamily: fontFamily.poppins600,
                 color: '#000000',
               }}>
               Withdraw Now
             </Text>
-          </View>
+          </Touchable>
         </View>
 
         <View style={{marginTop: hp(40), marginLeft: wp(18)}}>
@@ -151,7 +155,8 @@ const BankAccountScreen = () => {
           style={{
             borderWidth: 1,
             borderColor: '#BCCBB9',
-            height: hp(82),
+            // height: hp(82),
+            paddingVertical: hp(18),
             marginHorizontal: wp(18),
             borderRadius: 12,
             marginTop: hp(16),
@@ -162,7 +167,7 @@ const BankAccountScreen = () => {
               // justifyContent: 'space-between',
               alignItems: 'center',
               // paddingHorizontal: wp(24),
-              marginTop: hp(20),
+              // marginTop: hp(20),
               marginHorizontal: wp(20),
             }}>
             <View
@@ -216,8 +221,9 @@ const BankAccountScreen = () => {
                 Checking •••• 8902
               </Text>
             </View>
-            <RightIcon />
+            {/* <RightIcon /> */}
             {/* <ModeIcon /> */}
+            <RightGrey />
           </View>
         </View>
 
@@ -226,10 +232,11 @@ const BankAccountScreen = () => {
             borderWidth: 2,
             borderColor: '#BCCBB9',
             borderStyle: 'dashed',
-            height: hp(56),
+            // height: hp(56),
+            paddingVertical: hp(18),
             marginTop: hp(16),
             marginHorizontal: wp(18),
-            borderRadius: 12,
+            borderRadius: hp(12),
             flexDirection: 'row',
             alignItems: 'center',
             justifyContent: 'center',
@@ -342,6 +349,7 @@ const BankAccountScreen = () => {
                     color: '#0B1C30',
                     fontSize: fontSize(14),
                     fontFamily: fontFamily.poppins400,
+                    textAlign: 'right',
                   }}>
                   12/26
                 </Text>
@@ -413,6 +421,7 @@ const BankAccountScreen = () => {
                     color: '#0B1C30',
                     fontSize: fontSize(14),
                     fontFamily: fontFamily.poppins400,
+                    textAlign: 'right',
                   }}>
                   08/25
                 </Text>
@@ -450,150 +459,6 @@ const BankAccountScreen = () => {
             </Text>
           </Touchable>
         </View>
-        {/* 
-        <View
-          style={{
-            marginHorizontal: wp(18),
-            // height: hp(78),
-            paddingVertical: wp(16),
-            marginTop: hp(16),
-            borderWidth: 1,
-            borderColor: '#BCCBB9',
-            borderRadius: 12,
-          }}>
-          <View
-            style={{
-              // marginTop: hp(16),
-
-              marginHorizontal: wp(16),
-              flexDirection: 'row',
-              alignItems: 'center',
-              // backgroundColor:"pink"
-            }}>
-            <Image
-              source={images.pay_image}
-              style={{width: hp(40), height: hp(40)}}
-            />
-            <View
-              style={{
-                flexDirection: 'row',
-                // justifyContent: 'space-between',
-                marginHorizontal: wp(12),
-
-                // flex: 1,
-              }}>
-              <View>
-                <Text
-                  style={{
-                    color: '#0B1C30',
-                    fontSize: fontSize(16),
-                    fontFamily: fontFamily.poppins500,
-                  }}>
-                  Monthly Earnings
-                </Text>
-                <Text
-                  style={{
-                    color: '#3D4A3D',
-                    fontSize: fontSize(14),
-                    fontFamily: fontFamily.poppins400,
-                  }}>
-                  Oct 24, 2023
-                </Text>
-              </View>
-            </View>
-
-            <View
-              style={{
-                flexDirection: 'row',
-                justifyContent: 'space-between',
-                // backgroundColor: 'yellow',
-              }}>
-              <View>
-                <Text
-                  style={{
-                    color: '#006E2F',
-                    fontSize: fontSize(16),
-                    fontFamily: fontFamily.poppins500,
-                  }}>
-                  +$1,240.00
-                </Text>
-                <Text
-                  style={{
-                    color: '#12512C',
-                    fontSize: fontSize(12),
-                    fontFamily: fontFamily.poppins700,
-                    textAlign: 'right',
-                  }}>
-                  Completed
-                </Text>
-              </View>
-            </View>
-          </View>
-
-          <View
-            style={{
-              // marginTop: hp(22),
-              marginTop: hp(25),
-              marginHorizontal: wp(16),
-              flexDirection: 'row',
-              alignItems: 'center',
-              // backgroundColor:"pink"
-            }}>
-            <Image
-              source={images.pay_image}
-              style={{width: hp(40), height: hp(40)}}
-            />
-            <View
-              style={{
-                flexDirection: 'row',
-                justifyContent: 'space-between',
-                marginHorizontal: wp(12),
-                flex: 1,
-              }}>
-              <View>
-                <Text
-                  style={{
-                    color: '#0B1C30',
-                    fontSize: fontSize(16),
-                    fontFamily: fontFamily.poppins500,
-                  }}>
-                  Referral Bonus
-                </Text>
-                <Text
-                  style={{
-                    color: '#3D4A3D',
-                    fontSize: fontSize(14),
-                    fontFamily: fontFamily.poppins400,
-                  }}>
-                  Oct 12, 2023
-                </Text>
-              </View>
-            </View>
-
-            <View
-              style={{flexDirection: 'row', justifyContent: 'space-between'}}>
-              <View>
-                <Text
-                  style={{
-                    color: '#006E2F',
-                    fontSize: fontSize(16),
-                    fontFamily: fontFamily.poppins500,
-                  }}>
-                  +$1,240.00
-                </Text>
-                <Text
-                  style={{
-                    color: '#12512C',
-                    fontSize: fontSize(12),
-                    fontFamily: fontFamily.poppins700,
-                    textAlign: 'right',
-                  }}>
-                  Completed
-                </Text>
-              </View>
-            </View>
-          </View>
-        </View> */}
 
         <View
           style={{
@@ -668,8 +533,9 @@ const BankAccountScreen = () => {
           <View
             style={{
               width: '100%',
-              borderWidth: 0.8,
-              borderColor: '#BCCBB94D',
+              // borderWidth: 0.8,
+              height: 1,
+              backgroundColor: '#BCCBB94D',
               marginTop: hp(18),
             }}
           />

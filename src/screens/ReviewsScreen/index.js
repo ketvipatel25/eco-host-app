@@ -29,7 +29,7 @@ const ReviewsScreen = () => {
       <View
         style={{
           flexDirection: 'row',
-          marginLeft: wp(18),
+          marginHorizontal: wp(18),
           marginTop: hp(23),
           alignItems: 'center',
         }}>
@@ -40,9 +40,9 @@ const ReviewsScreen = () => {
           <Text
             style={{
               color: '#000000',
-              fontSize: fontSize(15),
+              fontSize: fontSize(16),
 
-              fontFamily: fontFamily.poppins400,
+              fontFamily: fontFamily.poppins500,
             }}>
             Verify Your Identity
           </Text>
@@ -63,7 +63,7 @@ const ReviewsScreen = () => {
         keyExtractor={item => item.id}
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
-          paddingBottom: hp(80),
+          paddingBottom: hp(38),
         }}
         ListHeaderComponent={() => (
           <View
@@ -111,6 +111,7 @@ const ReviewsScreen = () => {
               style={{
                 marginHorizontal: wp(17),
                 // height: hp(520),
+                // paddingVertical: wp(23),
                 borderWidth: 1,
                 borderColor: '#D6D6D6',
                 borderRadius: 18,
@@ -177,7 +178,7 @@ const ReviewsScreen = () => {
                   // justifyContent: 'space-around',
                   marginHorizontal: wp(23),
                   marginTop: hp(23),
-                  marginBottom: hp(35),
+                  marginBottom: hp(23),
                   gap: 12,
                 }}>
                 <View

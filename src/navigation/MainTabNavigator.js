@@ -36,6 +36,7 @@ import {useSafeAreaInsets} from 'react-native-safe-area-context';
 import SearchScreen from '../screens/SearchScreen';
 import MyFavouriteFarms from '../screens/MyFavouriteFarms';
 import BookingConfirmScreen from '../screens/BookingConfirmScreen';
+import FullDetailsScreen from '../screens/FulllDetailsScreen';
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
 
@@ -85,6 +86,7 @@ const ExploreStackScreen = () => {
       <Stack.Screen name="BasicInfo" component={SavedScreen} />
       <Stack.Screen name="MyOrderScreen" component={InboxScreen} />
       <Stack.Screen name="WishlistScreen" component={ProfileScreen} /> */}
+      {/* <Stack.Screen name="FullDetailsScreen" component={FullDetailsScreen} /> */}
     </Stack.Navigator>
   );
 };
@@ -143,15 +145,33 @@ const MainTabNavigator = () => {
         return {
           headerShown: false,
           tabBarStyle: {
-            height: isIOS ? hp(75) : hp(80),
+            height: isIOS ? hp(75) : hp(70),
             paddingTop: 5,
-            height: 80 + insets.bottom,
+            height: 70 + insets.bottom,
+            paddingBottom: insets.bottom,
             // paddingBottom: insets.bottom,
             borderTopWidth: 1,
             borderTopColor: '#E0E0E0',
             borderTopLeftRadius: 12,
             borderTopRightRadius: 12,
+            // backgroundColor: '#5c1818',
+            // overflow:"hidden"
           },
+
+          // tabBarStyle: {
+          // backgroundColor: '#5c1818',
+          //   height: 70 + insets.bottom,
+          //   paddingBottom: insets.bottom,
+          //   paddingTop: 5,
+
+          //   borderTopWidth: 1,
+          //   borderTopColor: '#E0E0E0',
+
+          //   borderTopLeftRadius: 12,
+          //   borderTopRightRadius: 12,
+
+          //   overflow: 'hidden',
+          // },
           tabBarIcon: ({focused}) => {
             // const iconSizeStyles = {
             //   ExploreStack: {width: hp(15), height: hp(16)},

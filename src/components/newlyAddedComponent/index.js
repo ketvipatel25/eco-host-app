@@ -129,7 +129,10 @@ const NewlyAddedComponent = () => {
               marginHorizontal: wp(20),
               borderRadius: 12,
             }}>
-            <View style={{}}>
+            <TouchableOpacity
+              style={{}}
+              onPress={() => navigation.navigate('FullDetailsScreen')}
+              activeOpacity={0.6}>
               <ImageBackground
                 source={images.jay_farm}
                 imageStyle={{
@@ -162,7 +165,7 @@ const NewlyAddedComponent = () => {
                   </TouchableOpacity>
                 </View>
               </ImageBackground>
-            </View>
+            </TouchableOpacity>
             <View
               style={{
                 marginTop: hp(16),

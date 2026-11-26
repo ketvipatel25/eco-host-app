@@ -1,8 +1,8 @@
 import React from 'react';
 import {NavigationContainer} from '@react-navigation/native';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
-import HomeScreen from './src/screens/HomeScreen';
-import DetailsScreen from './src/screens/DetailsScreen';
+// import HomeScreen from './src/screens/HomeScreen';
+// import DetailsScreen from './src/screens/DetailsScreen';
 import StartingScreen from './src/screens/StartingScreen';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
 import MainTabNavigator from './src/navigation/MainTabNavigator';
@@ -19,6 +19,7 @@ import ReviewsScreen from './src/screens/ReviewsScreen';
 import CurrencyScreen from './src/screens/CurrencyScreen';
 import HelpandSupportScreen from './src/screens/HelpandSupportScreen';
 import BookingIssueScreen from './src/screens/BookingIssueScreen';
+import FullDetailsScreen from './src/screens/FulllDetailsScreen';
 const Stack = createNativeStackNavigator();
 
 export default function AppNavigator() {
@@ -30,7 +31,7 @@ export default function AppNavigator() {
             headerShown: false,
           }}>
           {/* <Stack.Screen name="Home" component={HomeScreen} /> */}
-          {/* <Stack.Screen name="Details" component={DetailsScreen} /> */}
+          {/* <Stack.Screen name="Details" component={FullDetailsScreen} /> */}
           <Stack.Screen name="Starting" component={StartingScreen} />
           <Stack.Screen name="MainTabs" component={MainTabNavigator} />
           <Stack.Screen name="BookScreen" component={BookScreen} />
@@ -58,6 +59,10 @@ export default function AppNavigator() {
           <Stack.Screen
             name="BookingIssueScreen"
             component={BookingIssueScreen}
+          />
+          <Stack.Screen
+            name="FullDetailsScreen"
+            component={FullDetailsScreen}
           />
         </Stack.Navigator>
       </NavigationContainer>

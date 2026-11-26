@@ -9,12 +9,12 @@ import {images} from '../../assets';
 export default function SavedScreen() {
   const navigation = useNavigation();
   const collections = [
-    {
-      id: '1',
-      type: 'grid',
-      title: 'My Favourite Farms',
-      count: '3 saved',
-    },
+    // {
+    //   id: '1',
+    //   type: 'grid',
+    //   title: 'My Favourite Farms',
+    //   count: '3 saved',
+    // },
     {
       id: '2',
       type: 'single',
@@ -45,6 +45,13 @@ export default function SavedScreen() {
     },
     {
       id: '6',
+      type: 'single',
+      image: images.hero_image,
+      title: 'Eco Retreats',
+      count: '8 saved',
+    },
+    {
+      id: '7',
       type: 'single',
       image: images.hero_image,
       title: 'Eco Retreats',

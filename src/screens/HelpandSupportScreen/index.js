@@ -49,12 +49,14 @@ const HelpSupportScreen = () => {
           height: hp(50),
           justifyContent: 'center',
           alignItems: 'center',
+          // backgroundColor: 'pink',
         }}>
         <TouchableOpacity
           onPress={() => navigation.goBack()}
           style={{
             position: 'absolute',
             left: 0,
+            // backgroundColor: 'pink',
             width: wp(50),
             height: '100%',
             alignItems: 'center',
@@ -66,8 +68,8 @@ const HelpSupportScreen = () => {
         <Text
           style={{
             color: colors.pureBlack,
-            fontSize: fontSize(14),
-            fontFamily: fontFamily.poppins400,
+            fontSize: fontSize(16),
+            fontFamily: fontFamily.poppins500,
           }}>
           Help & Support
         </Text>
@@ -270,7 +272,7 @@ const HelpSupportScreen = () => {
             justifyContent: 'space-between',
             marginHorizontal: wp(18),
             marginTop: hp(22),
-            marginBottom: hp(30),
+            marginBottom: hp(22),
           }}>
           {/* Chat Button */}
           <TouchableOpacity
@@ -297,18 +299,18 @@ const HelpSupportScreen = () => {
             <Text
               style={{
                 color: colors.white,
-                fontSize: fontSize(14),
-                fontFamily: fontFamily.poppins400,
+                fontSize: fontSize(16),
+                fontFamily: fontFamily.poppins500,
               }}>
               {t('Chat with')}
             </Text>
             <Text
               style={{
                 color: colors.white,
-                fontSize: fontSize(14),
-                fontFamily: fontFamily.poppins400,
+                fontSize: fontSize(16),
+                fontFamily: fontFamily.poppins500,
               }}>
-              {t('support')}
+              {t('Support')}
             </Text>
           </TouchableOpacity>
 
@@ -328,10 +330,10 @@ const HelpSupportScreen = () => {
             <Text
               style={{
                 color: '#22C55E',
-                fontSize: fontSize(14),
-                fontFamily: fontFamily.poppins400,
+                fontSize: fontSize(16),
+                fontFamily: fontFamily.poppins500,
               }}>
-              {t('callUs')}
+              {t('Call Us')}
             </Text>
           </TouchableOpacity>
         </View>

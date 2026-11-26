@@ -34,6 +34,7 @@ export default function ProfileScreen() {
           flexDirection: 'row',
           alignItems: 'center',
           justifyContent: 'space-between',
+          // backgroundColor: 'pink',
         }}>
         <Text
           style={{
@@ -50,7 +51,7 @@ export default function ProfileScreen() {
       <ScrollView
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
-          paddingBottom: hp(100),
+          paddingBottom: hp(53),
         }}>
         <View
           style={{
@@ -58,11 +59,16 @@ export default function ProfileScreen() {
             // height: hp(252),
             borderRadius: 18,
             borderWidth: 1,
+            paddingVertical: hp(20),
             borderColor: '#DEDEDE',
             marginTop: hp(24),
             marginHorizontal: wp(18),
           }}>
-          <View style={{marginTop: hp(35), alignItems: 'center'}}>
+          <View
+            style={{
+              // marginTop: hp(35),
+              alignItems: 'center',
+            }}>
             <Image
               source={images.profile_image}
               style={{width: wp(100), height: hp(100), resizeMode: 'contain'}}
@@ -82,7 +88,7 @@ export default function ProfileScreen() {
             style={{
               alignItems: 'center',
               marginTop: hp(5),
-              marginBottom: hp(39),
+              // marginBottom: hp(39),
             }}>
             <Text
               style={{
@@ -101,7 +107,7 @@ export default function ProfileScreen() {
             alignItems: 'center',
             // justifyContent: 'space-between',
             marginHorizontal: wp(25),
-            marginTop: hp(21),
+            marginTop: hp(29),
           }}>
           <View>
             <InfoIcon />

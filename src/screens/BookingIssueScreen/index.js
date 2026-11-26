@@ -20,7 +20,8 @@ const BookingIssueScreen = () => {
           flexDirection: 'row',
           alignItems: 'center',
           marginTop: hp(23),
-          marginLeft: wp(18),
+          // marginLeft: wp(18),
+          marginHorizontal: wp(18),
         }}>
         <TouchableOpacity onPress={() => navigation.goBack()}>
           <Arrow_icon />
@@ -50,7 +51,7 @@ const BookingIssueScreen = () => {
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins700,
                 color: '#000000',
               }}>
@@ -58,12 +59,13 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
+                // lineHeight: 24,
               }}>
               Your booking may not be confirmed due to:
             </Text>
@@ -74,7 +76,7 @@ const BookingIssueScreen = () => {
               flexDirection: 'row',
               marginHorizontal: wp(5),
               alignItems: 'flex-start',
-              marginTop: hp(22),
+              marginTop: hp(10),
             }}>
             <View
               style={{
@@ -90,10 +92,10 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
-                lineHeight: hp(20),
+                // lineHeight: hp(20),
               }}>
               Payment failure
             </Text>
@@ -119,10 +121,9 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
-                lineHeight: hp(20),
               }}>
               Slot unavailable
             </Text>
@@ -148,10 +149,9 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
-                lineHeight: hp(20),
               }}>
               Network error
             </Text>
@@ -177,19 +177,18 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
-                lineHeight: hp(20),
               }}>
               Service provider cancellation
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
               }}>
@@ -209,11 +208,11 @@ const BookingIssueScreen = () => {
         {/* 2  */}
 
         <View
-          style={{marginTop: hp(22), marginLeft: wp(18), marginRight: wp(24)}}>
+          style={{marginTop: hp(21), marginLeft: wp(18), marginRight: wp(24)}}>
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins700,
                 color: '#000000',
                 lineHeight: hp(18),
@@ -223,10 +222,10 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
               }}>
@@ -244,7 +243,7 @@ const BookingIssueScreen = () => {
                 width: 5,
                 height: 5,
                 borderRadius: 2.5,
-                backgroundColor: '#000',
+                backgroundColor: '#000000',
                 marginTop: 8, // adjust 7-9 as needed
                 marginRight: 8,
               }}
@@ -253,13 +252,13 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
-                lineHeight: hp(20),
+                lineHeight: hp(22),
               }}>
-              The amount will be automatically refunded within{'\n'}
-              3–7 working days, or
+              The amount will be automatically refunded {'\n'}
+              within 3–7 working days, or
             </Text>
           </View>
 
@@ -283,10 +282,10 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
-                lineHeight: hp(20),
+                lineHeight: hp(22),
               }}>
               Please contact customer support with your transaction ID.
             </Text>
@@ -305,24 +304,24 @@ const BookingIssueScreen = () => {
         {/* 3  */}
 
         <View
-          style={{marginTop: hp(22), marginLeft: wp(18), marginRight: wp(24)}}>
+          style={{marginTop: hp(21), marginLeft: wp(18), marginRight: wp(24)}}>
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins700,
                 color: '#000000',
-                lineHeight: hp(18),
+                // lineHeight: hp(18),
               }}>
               3. How can I check my booking status?
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
-                fontFamily: fontFamily.poppins600,
+                fontSize: fontSize(14),
+                fontFamily: fontFamily.poppins400,
                 color: '#000000',
               }}>
               App → Profile → My Bookings
@@ -330,10 +329,10 @@ const BookingIssueScreen = () => {
 
             <Text
               style={{
-                fontSize: fontSize(12),
-                fontFamily: fontFamily.poppins600,
+                fontSize: fontSize(14),
+                fontFamily: fontFamily.poppins400,
                 color: '#000000',
-                lineHeight: hp(18),
+                // lineHeight: hp(18),
               }}>
               There you can see:
             </Text>
@@ -359,7 +358,7 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(20),
@@ -388,7 +387,7 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(20),
@@ -417,7 +416,7 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(20),
@@ -446,7 +445,7 @@ const BookingIssueScreen = () => {
             <Text
               style={{
                 flex: 1,
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(20),
@@ -465,11 +464,11 @@ const BookingIssueScreen = () => {
           }}
         />
 
-        <View style={{marginTop: hp(22), marginHorizontal: wp(18)}}>
+        <View style={{marginTop: hp(21), marginHorizontal: wp(18)}}>
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins700,
                 color: '#000000',
                 lineHeight: hp(18),
@@ -478,24 +477,24 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(22),
                 width: '100%',
               }}>
-              Yes, you can modify your booking before the {'\n'}service start
-              time (subject to provider availability).
+              Yes, you can modify your booking before the {'\n'}
+              service start time (subject to provider availability).
             </Text>
           </View>
 
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
 
@@ -515,11 +514,11 @@ const BookingIssueScreen = () => {
           }}
         />
 
-        <View style={{marginTop: hp(22), marginHorizontal: wp(18)}}>
+        <View style={{marginTop: hp(21), marginHorizontal: wp(18)}}>
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins700,
                 color: '#000000',
                 lineHeight: hp(18),
@@ -528,10 +527,10 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(20),
@@ -540,18 +539,6 @@ const BookingIssueScreen = () => {
               My Bookings → Select Booking → Cancel
             </Text>
           </View>
-
-          {/* <View style={{marginTop: hp(22)}}>
-            <Text
-              style={{
-                fontSize: fontSize(12),
-                fontFamily: fontFamily.poppins400,
-                color: '#000000',
-                lineHeight: hp(22),
-              }}>
-              Refund policy may apply based on cancellation time.
-            </Text>
-          </View> */}
         </View>
 
         <View
@@ -562,11 +549,11 @@ const BookingIssueScreen = () => {
             marginTop: hp(21),
           }}
         />
-        <View style={{marginTop: hp(22), marginHorizontal: wp(18)}}>
+        <View style={{marginTop: hp(21), marginHorizontal: wp(18)}}>
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins700,
                 color: '#000000',
                 lineHeight: hp(18),
@@ -575,10 +562,10 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(22),
@@ -588,10 +575,10 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 // lineHeight: hp(22),
@@ -610,11 +597,11 @@ const BookingIssueScreen = () => {
           }}
         />
 
-        <View style={{marginTop: hp(22), marginHorizontal: wp(18)}}>
+        <View style={{marginTop: hp(21), marginHorizontal: wp(18)}}>
           <View>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins700,
                 color: '#000000',
                 lineHeight: hp(18),
@@ -623,10 +610,10 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 lineHeight: hp(22),
@@ -636,10 +623,10 @@ const BookingIssueScreen = () => {
             </Text>
           </View>
 
-          <View style={{marginTop: hp(22)}}>
+          <View style={{marginTop: hp(10)}}>
             <Text
               style={{
-                fontSize: fontSize(12),
+                fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
                 color: '#000000',
                 // lineHeight: hp(22),
@@ -663,7 +650,7 @@ const BookingIssueScreen = () => {
             color: '#828282',
             marginTop: hp(26),
             textAlign: 'center',
-            fontSize: fontSize(12),
+            fontSize: fontSize(14),
             fontFamily: fontFamily.poppins400,
           }}>
           Still Need help? Our team is available 24/7
@@ -675,7 +662,7 @@ const BookingIssueScreen = () => {
             justifyContent: 'space-between',
             marginHorizontal: wp(18),
             marginTop: hp(22),
-            marginBottom: hp(30),
+            marginBottom: hp(22),
           }}>
           {/* Chat Button */}
           <TouchableOpacity

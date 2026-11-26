@@ -18,7 +18,7 @@ const CurrencyScreen = () => {
       <View
         style={{
           flexDirection: 'row',
-          marginLeft: wp(18),
+          marginHorizontal: wp(18),
           marginTop: hp(23),
           alignItems: 'center',
         }}>
@@ -29,9 +29,9 @@ const CurrencyScreen = () => {
           <Text
             style={{
               color: '#000000',
-              fontSize: fontSize(15),
+              fontSize: fontSize(16),
 
-              fontFamily: fontFamily.poppins400,
+              fontFamily: fontFamily.poppins500,
             }}>
             Language & Currency
           </Text>
@@ -41,8 +41,8 @@ const CurrencyScreen = () => {
       <View
         style={{
           width: '100%',
-          borderWidth: 0.8,
-          borderColor: '#E3E3E3',
+          height: 1,
+          backgroundColor: '#E3E3E3',
           marginTop: hp(21),
         }}
       />
@@ -99,8 +99,9 @@ const CurrencyScreen = () => {
         style={{
           // width: '100%',
           marginHorizontal: wp(18),
-          borderWidth: 0.8,
-          borderColor: '#E3E3E3',
+          // borderWidth: 0.8,
+          height: 1,
+          backgroundColor: '#E3E3E3',
           // marginTop: hp(21),
         }}
       />
@@ -165,8 +166,9 @@ const CurrencyScreen = () => {
         style={{
           // width: '100%',
           marginHorizontal: wp(18),
-          borderWidth: 0.8,
-          borderColor: '#E3E3E3',
+          // borderWidth: 0.8,
+          height: 1,
+          backgroundColor: '#E3E3E3',
           // marginTop: hp(21),
         }}
       />
@@ -231,8 +233,8 @@ const CurrencyScreen = () => {
         style={{
           // width: '100%',
           marginHorizontal: wp(18),
-          borderWidth: 0.8,
-          borderColor: '#E3E3E3',
+          height: 1,
+          backgroundColor: '#E3E3E3',
           // marginTop: hp(21),
         }}
       />
@@ -259,7 +261,7 @@ const CurrencyScreen = () => {
               // marginRight: 27,
               marginRight: 10,
               flex: 1,
-              height: hp(100),
+              // height: hp(100),
               // backgroundColor: 'pink',
             }}>
             <Text
@@ -267,6 +269,7 @@ const CurrencyScreen = () => {
                 color: '#3D4A3D',
                 fontSize: fontSize(14),
                 fontFamily: fontFamily.poppins400,
+                lineHeight: 24,
               }}>
               Your language and currency settings will update how you see prices
               and descriptions across EcoHost. Some hosts may only offer content

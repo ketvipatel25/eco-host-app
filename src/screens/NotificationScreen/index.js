@@ -3,6 +3,9 @@ import {Text, View, ScrollView} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {fontFamily, fontSize, hp, Touchable, wp} from '../../utils/helpers';
 import {useNavigation} from '@react-navigation/native';
+import {SectionList} from 'react-native';
+import {useState} from 'react';
+
 import {
   Arrow_icon,
   EmptyModeIcon,
@@ -14,25 +17,99 @@ import {
 
 const NotificationScreen = () => {
   const navigation = useNavigation();
+
+  const notificationData = [
+    {
+      category: 'TRAVEL UPDATES',
+      data: [
+        {
+          id: '1',
+          title: 'Inspiration and offers',
+          description:
+            'Get sustainable travel tips and exclusive eco-friendly deals.',
+          enabled: true,
+        },
+        {
+          id: '2',
+          title: 'Trip planning',
+          description: 'Alerts about your bookings, flight changes, and stays.',
+          enabled: false,
+        },
+      ],
+    },
+    {
+      category: 'COMMUNITY & SAFETY',
+      data: [
+        {
+          id: '3',
+          title: 'News and programs',
+          description:
+            'EcoHost news, sustainability reports, and eco-credit rewards.',
+          enabled: true,
+        },
+        {
+          id: '4',
+          title: 'Travel regulations',
+          description: 'Important updates on health, visa, and local eco-laws.',
+          enabled: true,
+        },
+      ],
+    },
+
+    {
+      category: 'COMMUNITY & SAFETY',
+      data: [
+        {
+          id: '5',
+          title: 'News and programs',
+          description:
+            'EcoHost news, sustainability reports, and eco-credit rewards.',
+          enabled: true,
+        },
+        {
+          id: '6',
+          title: 'Travel regulations',
+          description: 'Important updates on health, visa, and local eco-laws.',
+          enabled: true,
+        },
+      ],
+    },
+  ];
+  const [notifications, setNotifications] = useState(notificationData);
+  const toggleNotification = (sectionIndex, itemId) => {
+    const updated = [...notifications];
+
+    updated[sectionIndex].data = updated[sectionIndex].data.map(item =>
+      item.id === itemId ? {...item, enabled: !item.enabled} : item,
+    );
+
+    setNotifications(updated);
+  };
   return (
-    <SafeAreaView>
+    <SafeAreaView style={{flex: 1, backgroundColor: '#FFFFFF'}}>
       <View
         style={{
           flexDirection: 'row',
           marginLeft: wp(18),
+          marginHorizontal: wp(18),
           marginTop: hp(22),
           alignItems: 'center',
+          // backgroundColor: 'pink',
         }}>
         <Touchable onPress={() => navigation.goBack()}>
           <Arrow_icon />
         </Touchable>
-        <View style={{alignItems: 'center', flex: 1}}>
+        <View
+          style={{
+            alignItems: 'center',
+            flex: 1,
+            //  backgroundColor: 'red'
+          }}>
           <Text
             style={{
               color: '#000000',
-              fontSize: fontSize(15),
-
-              fontFamily: fontFamily.poppins400,
+              fontSize: fontSize(16),
+              fontFamily: fontFamily.poppins500,
             }}>
             Notifications
           </Text>
@@ -41,8 +118,10 @@ const NotificationScreen = () => {
       <View
         style={{
           width: '100%',
-          borderWidth: 0.6,
-          borderColor: '#E3E3E3',
+          // borderWidth: 0.6,
+          // borderColor: '#E3E3E3',
+          height: 1,
+          backgroundColor: '#E3E3E3',
           marginTop: hp(21),
         }}
       />
@@ -51,69 +130,99 @@ const NotificationScreen = () => {
         contentContainerStyle={{
           paddingBottom: hp(60),
         }}>
-        <View style={{marginTop: hp(20), marginHorizontal: wp(22)}}>
-          <Text
-            style={{
-              color: '#3D4A3D',
-              fontSize: fontSize(12),
-              fontFamily: fontFamily.poppins700,
-            }}>
-            TRAVEL UPDATES
-          </Text>
-        </View>
-        <View
-          style={{
-            flexDirection: 'row',
-            justifyContent: 'space-between',
-            // paddingHorizontal: wp(24),
-            marginTop: hp(20),
-            marginHorizontal: wp(20),
-          }}>
-          <View
-            style={{
-              width: hp(29),
-              height: hp(29),
-              borderRadius: 20,
-              backgroundColor: '#F6F0FF',
-              alignItems: 'center',
-              justifyContent: 'center',
-              // flexDirection: 'row',
-            }}>
-            <NotiIcon />
-          </View>
+        <SectionList
+          // sections={notificationData}
+          sections={notifications}
+          scrollEnabled={false}
+          keyExtractor={item => item.id}
+          showsVerticalScrollIndicator={false}
+          renderSectionHeader={({section}) => (
+            <View style={{marginTop: hp(20), marginHorizontal: wp(22)}}>
+              <Text
+                style={{
+                  color: '#3D4A3D',
+                  fontSize: fontSize(12),
+                  fontFamily: fontFamily.poppins700,
+                }}>
+                {/* TRAVEL UPDATES */}
+                {section.category}
+              </Text>
+            </View>
+          )}
+          renderItem={({item, section}) => {
+            const sectionIndex = notifications.findIndex(
+              s => s.category === section.category,
+            );
+            return (
+              <View
+                style={{
+                  flexDirection: 'row',
+                  justifyContent: 'space-between',
+                  // paddingHorizontal: wp(24),
+                  marginTop: hp(20),
+                  marginHorizontal: wp(20),
+                }}>
+                <View
+                  style={{
+                    width: hp(29),
+                    height: hp(29),
+                    borderRadius: 20,
+                    backgroundColor: '#F6F0FF',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    // flexDirection: 'row',
+                  }}>
+                  <NotiIcon />
+                </View>
 
-          <View
-            style={{
-              // width: wp(223),
+                <View
+                  style={{
+                    // width: wp(223),
 
-              // height: hp(68),
-              // backgroundColor: 'pink',
-              flex: 1,
-              marginLeft: wp(15),
-              marginRight: wp(6),
-            }}>
-            <Text
-              style={{
-                color: '#0B1C30',
-                fontSize: fontSize(16),
-                fontFamily: fontFamily.poppins600,
-              }}>
-              TRAVEL UPDATES
-            </Text>
+                    // height: hp(68),
+                    // backgroundColor: 'pink',
+                    flex: 1,
+                    marginLeft: wp(15),
+                    marginRight: wp(6),
+                  }}>
+                  <Text
+                    style={{
+                      color: '#0B1C30',
+                      fontSize: fontSize(16),
+                      fontFamily: fontFamily.poppins600,
+                    }}>
+                    {item.title}
+                  </Text>
 
-            <Text
-              style={{
-                color: '#0B1C30',
-                fontSize: fontSize(14),
-                fontFamily: fontFamily.poppins400,
-              }}>
-              Get sustainable travel tips and exclusive eco-friendly deals.
-            </Text>
-          </View>
-          <ModeIcon />
-        </View>
-
-        <View
+                  <Text
+                    style={{
+                      color: '#0B1C30',
+                      fontSize: fontSize(14),
+                      fontFamily: fontFamily.poppins400,
+                    }}>
+                    {item.description}
+                  </Text>
+                </View>
+                <Touchable
+                  onPress={() => {
+                    setNotifications(prev =>
+                      prev.map(section => ({
+                        ...section,
+                        data: section.data.map(dataItem =>
+                          dataItem.id === item.id
+                            ? {...dataItem, enabled: !dataItem.enabled}
+                            : dataItem,
+                        ),
+                      })),
+                    );
+                  }}>
+                  {item.enabled ? <ModeIcon /> : <EmptyModeIcon />}
+                </Touchable>
+              </View>
+            );
+          }}
+        />
+        {/* <View
           style={{
             flexDirection: 'row',
             justifyContent: 'space-between',
@@ -277,7 +386,7 @@ const NotificationScreen = () => {
             </Text>
           </View>
           <ModeIcon />
-        </View>
+        </View> */}
 
         <View
           style={{

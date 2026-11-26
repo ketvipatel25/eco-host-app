@@ -76,7 +76,40 @@ import TimeZoneIcon from './svgIcons/time_zone_icon.svg';
 import Icon from './svgIcons/icon.svg';
 import HomeBlack from './svgIcons/home_black.svg';
 import BottomArrow from './svgIcons/bottom_arrow.svg';
+import Share1Icon from './svgIcons/share_icon.svg';
+import HeartIcon from './svgIcons/home_black.svg';
+import HostIcon from './svgIcons/eco_host_icon.svg';
+import TimeIcon from './svgIcons/thumb_icon.svg';
+import BreakFastIcon from './svgIcons/black_alert.svg';
+import FruitPacking from './svgIcons/farm_tours.svg';
+import TableMeals from './svgIcons/add_icon.svg';
+import NatureWalk from './svgIcons/currency_icon.svg';
+import SafetyIcon from './svgIcons/saved_green.svg';
+import Right1Icon from './svgIcons/recent1_icon.svg';
+import AidIcon from './svgIcons/add_icon.svg';
+import FireIcon from './svgIcons/farm_tours.svg';
+import GreenStar from './svgIcons/green_icon.svg';
+import PicnicIcon from './svgIcons/payment_icon.svg';
+import DropDown from './svgIcons/direction_icon.svg';
+import DateIcon from './svgIcons/debit.svg';
+import Button from './svgIcons/black_alert.svg';
+import Verify from './svgIcons/visa.svg';
+import CalculationIcon from './svgIcons/cal_icon.svg';
 export {
+  HeartIcon,
+  CalculationIcon,
+  DropDown,
+  Verify,
+  Button,
+  AidIcon,
+  GreenStar,
+  FireIcon,
+  Right1Icon,
+  SafetyIcon,
+  TableMeals,
+  FruitPacking,
+  NatureWalk,
+  BreakFastIcon,
   MainIcon,
   TimeZoneIcon,
   AddIcon,
@@ -151,23 +184,36 @@ export {
   // LeftBlack,
   ProfileLeftIcon,
   ShapeIcon,
+  HostIcon,
+  TimeIcon,
   InfoIcon,
   LoginIcon,
   RecentIcon,
+  Share1Icon,
+  PicnicIcon,
   ThumbIcon,
+  DateIcon,
 };
 
 export const images = {
   main_image: require('./images/main1_image.png'),
+  Green_star: require('./images/green_star_image.png'),
+  review_image: require('./images/review1_image.png'),
+  large_image: require('./images/large1_image.png'),
   green_image: require('./images/green1_image.png'),
   top_image: require('./images/top1_image.png'),
+  pagination_image: require('./images/pagination1_image.png'),
+  white_image: require('./images/pagination2_image.png'),
   top22_image: require('./images/topsmall_image.png'),
   gujarat_image: require('./images/gujarat1_image.png'),
   jay_farm: require('./images/jay_farm_image.png'),
   stay_image: require('./images/stay1_image.png'),
   jayfarm_image: require('./images/farm1_image.png'),
   pay_image: require('./images/pay1_image.png'),
+  jay_image: require('./images/jay1_image.png'),
+  picnic_icon: require('./images/picnic1_image.png'),
   jayfarm2_image: require('./images/faem2_image.png'),
+  Jay_image: require('./images/jay2_image.png'),
   jay3_image: require('./images/jayfarm3_image.png'),
   jay4_image: require('./images/jayfarm4_image.png'),
   hero_image: require('./images/hero1_image.png'),

@@ -15,14 +15,17 @@ import {
 } from '../../assets';
 import GradientButton from '../../components/GradientButton';
 import GreenButton from '../../components/GreenButton';
+import {useNavigation} from '@react-navigation/native';
 const PaymentScreen = () => {
+  const navigation = useNavigation();
   return (
     <SafeAreaView style={{flex: 1, backgroundColor: '#FFFFFF'}}>
       <View
         style={{
           flexDirection: 'row',
-          marginLeft: wp(22),
+          marginHorizontal: wp(22),
           marginTop: hp(23),
+          // backgroundColor: 'pink',
           alignItems: 'center',
         }}>
         <Touchable onPress={() => navigation.goBack()}>
@@ -32,9 +35,8 @@ const PaymentScreen = () => {
           <Text
             style={{
               color: '#000000',
-              fontSize: fontSize(15),
-
-              fontFamily: fontFamily.poppins400,
+              fontSize: fontSize(16),
+              fontFamily: fontFamily.poppins500,
             }}>
             Verify Your Identity
           </Text>

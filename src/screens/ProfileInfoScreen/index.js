@@ -14,7 +14,8 @@ const ProfileInfoScreen = () => {
           flexDirection: 'row',
           alignItems: 'center',
           marginTop: hp(23),
-          marginLeft: wp(22),
+          marginHorizontal: wp(22),
+          // backgroundColor: 'pink',
         }}>
         <TouchableOpacity onPress={() => navigation.goBack()}>
           <Arrow_icon />
@@ -33,8 +34,10 @@ const ProfileInfoScreen = () => {
 
       <View
         style={{
-          borderWidth: 1,
-          borderColor: '#E3E3E3',
+          // borderWidth: 1,
+          height: hp(1),
+          // borderColor: '#E3E3E3',
+          backgroundColor: '#E3E3E3',
           // marginHorizontal: wp(17),
           marginTop: hp(21),
         }}
@@ -42,7 +45,7 @@ const ProfileInfoScreen = () => {
       <ScrollView
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{
-          paddingBottom: hp(60),
+          paddingBottom: hp(0),
         }}>
         <View
           style={{
@@ -227,8 +230,10 @@ const ProfileInfoScreen = () => {
 
         <View
           style={{
-            borderWidth: 0.6,
-            borderColor: '#DBDBDB',
+            // borderWidth: 0.6,
+            height: 1,
+            // borderColor: '#DBDBDB',
+            backgroundColor: '#DBDBDB',
             marginHorizontal: wp(17),
             marginTop: hp(23),
           }}
@@ -277,8 +282,11 @@ const ProfileInfoScreen = () => {
 
         <View
           style={{
-            borderWidth: 0.6,
-            borderColor: '#DBDBDB',
+            // borderWidth: 0.6,
+            // borderColor: '#DBDBDB',
+            height: 1,
+            // borderColor: '#DBDBDB',
+            backgroundColor: '#DBDBDB',
             marginHorizontal: wp(17),
             marginTop: hp(23),
           }}
@@ -327,8 +335,11 @@ const ProfileInfoScreen = () => {
 
         <View
           style={{
-            borderWidth: 0.6,
-            borderColor: '#DBDBDB',
+            // borderWidth: 0.6,
+            // borderColor: '#DBDBDB',
+            height: 1,
+            // borderColor: '#DBDBDB',
+            backgroundColor: '#DBDBDB',
             marginHorizontal: wp(17),
             marginTop: hp(23),
           }}
@@ -341,7 +352,7 @@ const ProfileInfoScreen = () => {
             alignItems: 'center',
             height: hp(40),
             backgroundColor: '#FCF2F2',
-            marginBottom: hp(15),
+            marginBottom: hp(38),
             justifyContent: 'center',
             borderRadius: 25,
           }}>
