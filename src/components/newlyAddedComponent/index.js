@@ -9,7 +9,18 @@ import {
   FlatList,
 } from 'react-native';
 import {fontFamily, fontSize, hp, wp} from '../../utils/helpers';
-import {images, LeftIcon, RightIcon, SaveIcon, StarIcon} from '../../assets';
+import {
+  BlackSavedIcon,
+  BookButton,
+  images,
+  LeftIcon,
+  Location,
+  NewLocationIcon,
+  NewStarGreenIcon,
+  RightIcon,
+  SaveIcon,
+  StarIcon,
+} from '../../assets';
 import GradientButton from '../GradientButton';
 import {useNavigation} from '@react-navigation/native';
 const farmData = [
@@ -63,60 +74,11 @@ const NewlyAddedComponent = () => {
   const navigation = useNavigation();
   return (
     <>
-      {/* <View
-        style={{
-          marginHorizontal: wp(20),
-          flexDirection: 'row',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-        }}>
-        <Text
-          style={{
-            color: '#000',
-            fontFamily: fontFamily.poppins700,
-            fontSize: fontSize(24),
-          }}>
-          Newly Added
-        </Text>
-
-        <View
-          style={{
-            flexDirection: 'row',
-            alignItems: 'center',
-            gap: wp(12),
-          }}>
-          <TouchableOpacity
-            style={{
-              width: hp(32),
-              height: hp(32),
-              borderRadius: 20,
-              borderColor: '#6D7B6C',
-              borderWidth: 1,
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}>
-            <LeftIcon />
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={{
-              width: hp(32),
-              height: hp(32),
-              borderRadius: 20,
-              borderColor: '#6D7B6C',
-              borderWidth: 1,
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}>
-            <RightIcon />
-          </TouchableOpacity>
-        </View>
-      </View> */}
       <FlatList
         data={farmData}
         keyExtractor={item => item.id}
         // contentContainerStyle={{paddingBottom}}
-        contentContainerStyle={{paddingBottom: 70}}
+        contentContainerStyle={{paddingBottom: hp(150)}}
         showsVerticalScrollIndicator={false}
         renderItem={({item}) => (
           <View
@@ -136,19 +98,19 @@ const NewlyAddedComponent = () => {
               <ImageBackground
                 source={images.jay_farm}
                 imageStyle={{
-                  borderTopLeftRadius: 12,
-                  borderTopRightRadius: 12,
+                  borderTopLeftRadius: wp(12),
+                  borderTopRightRadius: wp(12),
                 }}
                 style={{
                   width: '100%',
-                  height: hp(261),
+                  height: hp(192),
                 }}>
                 <View
                   style={{
                     width: hp(40),
                     height: hp(40),
                     borderRadius: 24,
-                    backgroundColor: 'rgba(0, 0, 0, 0.2)',
+                    backgroundColor: '#FFFFFFD9',
                     alignItems: 'center',
                     justifyContent: 'center',
                     position: 'absolute',
@@ -161,7 +123,7 @@ const NewlyAddedComponent = () => {
                         screen: 'SavedScreen',
                       })
                     }>
-                    <SaveIcon />
+                    <BlackSavedIcon />
                   </TouchableOpacity>
                 </View>
               </ImageBackground>
@@ -176,9 +138,9 @@ const NewlyAddedComponent = () => {
               }}>
               <Text
                 style={{
-                  color: '#000',
-                  fontFamily: fontFamily.poppins600,
-                  fontSize: fontSize(20),
+                  color: '#0B1C30',
+                  fontFamily: fontFamily.poppins400,
+                  fontSize: fontSize(18),
                 }}>
                 {item.name}
               </Text>
@@ -188,7 +150,7 @@ const NewlyAddedComponent = () => {
                   flexDirection: 'row',
                   gap: wp(4),
                 }}>
-                <StarIcon
+                <NewStarGreenIcon
                   style={{
                     includeFontPadding: false,
                     textAlignVertical: 'center',
@@ -199,7 +161,7 @@ const NewlyAddedComponent = () => {
                   style={{
                     color: '#000',
                     fontFamily: fontFamily.poppins700,
-                    fontSize: fontSize(12),
+                    fontSize: fontSize(14),
                     includeFontPadding: false,
                     textAlignVertical: 'center',
                   }}>
@@ -209,7 +171,7 @@ const NewlyAddedComponent = () => {
                 <Text
                   style={{
                     color: '#000',
-                    fontFamily: fontFamily.poppins700,
+                    fontFamily: fontFamily.poppins400,
                     fontSize: fontSize(12),
                     includeFontPadding: false,
                     textAlignVertical: 'center',
@@ -218,15 +180,39 @@ const NewlyAddedComponent = () => {
                 </Text>
               </View>
             </View>
-            <Text
+
+            <View
               style={{
-                color: '#000',
-                fontFamily: fontFamily.poppins400,
-                fontSize: fontSize(14),
-                left: wp(16),
+                flexDirection: 'row',
+                alignItems: 'center',
+                marginLeft: wp(16),
               }}>
-              {item.location}
-            </Text>
+              <NewLocationIcon
+                style={{
+                  includeFontPadding: false,
+                  marginRight: wp(4),
+                  textAlignVertical: 'center',
+                }}
+              />
+              <Text
+                style={{
+                  color: '#3D4A3D',
+                  fontFamily: fontFamily.poppins400,
+                  fontSize: fontSize(14),
+                  // left: wp(16),
+                }}>
+                {item.location}
+              </Text>
+            </View>
+
+            <View
+              style={{
+                marginHorizontal: wp(16),
+                height: hp(1),
+                backgroundColor: '#BCCBB9',
+                marginTop: hp(16),
+              }}
+            />
 
             <View
               style={{
@@ -235,7 +221,7 @@ const NewlyAddedComponent = () => {
                 marginHorizontal: wp(16),
                 justifyContent: 'space-between',
                 // backgroundColor: 'red',
-                marginTop: hp(15),
+                marginTop: hp(16),
                 marginBottom: hp(16),
               }}>
               {/* Left Side */}
@@ -247,10 +233,10 @@ const NewlyAddedComponent = () => {
                 <Text
                   style={{
                     color: '#006E2F',
-                    fontFamily: fontFamily.poppins600,
-                    fontSize: fontSize(20),
+                    fontFamily: fontFamily.poppins700,
+                    fontSize: fontSize(16),
                   }}>
-                  ₹ {item.price}
+                  {item.price}{' '}
                 </Text>
                 <Text
                   style={{
@@ -258,28 +244,13 @@ const NewlyAddedComponent = () => {
                     fontFamily: fontFamily.poppins400,
                     fontSize: fontSize(12),
                   }}>
-                  / person
+                  each
                 </Text>
               </View>
               <TouchableOpacity
                 activeOpacity={0.6}
-                onPress={() => navigation.navigate('BookScreen')}
-                style={{
-                  width: hp(81),
-                  height: hp(32),
-                  backgroundColor: '#006E2F',
-                  borderRadius: 25,
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                }}>
-                <Text
-                  style={{
-                    color: '#FFFFFF',
-                    fontFamily: fontFamily.poppins400,
-                    fontSize: fontSize(12),
-                  }}>
-                  Book
-                </Text>
+                onPress={() => navigation.navigate('BookScreen')}>
+                <BookButton />
               </TouchableOpacity>
             </View>
           </View>

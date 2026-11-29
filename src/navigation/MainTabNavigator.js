@@ -26,7 +26,7 @@ import {
 } from '../assets';
 
 // Utils
-import {fontFamily, fontSize, hp, isIOS} from '../utils/helpers';
+import {fontFamily, fontSize, hp, isIOS, wp} from '../utils/helpers';
 import ExploreScreen from '../screens/ExploreScreen';
 import StaysScreen from '../screens/StaysScreen';
 import SavedScreen from '../screens/SavedScreen';
@@ -151,36 +151,13 @@ const MainTabNavigator = () => {
             paddingBottom: insets.bottom,
             // paddingBottom: insets.bottom,
             borderTopWidth: 1,
-            borderTopColor: '#E0E0E0',
-            borderTopLeftRadius: 12,
-            borderTopRightRadius: 12,
-            // backgroundColor: '#5c1818',
-            // overflow:"hidden"
+            backgroundColor: '#BCCBB9',
+            borderTopColor: '#EFF4FF',
+            borderTopLeftRadius: wp(12),
+            borderTopRightRadius: wp(12),
           },
 
-          // tabBarStyle: {
-          // backgroundColor: '#5c1818',
-          //   height: 70 + insets.bottom,
-          //   paddingBottom: insets.bottom,
-          //   paddingTop: 5,
-
-          //   borderTopWidth: 1,
-          //   borderTopColor: '#E0E0E0',
-
-          //   borderTopLeftRadius: 12,
-          //   borderTopRightRadius: 12,
-
-          //   overflow: 'hidden',
-          // },
           tabBarIcon: ({focused}) => {
-            // const iconSizeStyles = {
-            //   ExploreStack: {width: hp(15), height: hp(16)},
-            //   StayStack: {width: hp(16), height: hp(16)},
-            //   SavedStack: {width: hp(16), height: hp(16)},
-            //   InboxStack: {width: hp(16), height: hp(16)},
-            //   ProfileStack: {width: hp(13), height: hp(16)},
-            // };
-
             const iconSizeStyles = {
               ExploreStack: {width: hp(20), height: hp(20)},
               StayStack: {width: hp(20), height: hp(20)},

@@ -2,7 +2,7 @@ import React from 'react';
 import {View, Text, Image, ImageBackground, FlatList} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {fontFamily, fontSize, hp, wp} from '../../utils/helpers';
-import {images} from '../../assets';
+import {images, RightGreenIcon} from '../../assets';
 const TopDestinationComponent = () => {
   const destinations = [
     {
@@ -35,22 +35,29 @@ const TopDestinationComponent = () => {
     <>
       <View
         style={{
-          marginTop: hp(24),
+          marginTop: hp(40),
+          paddingHorizontal: wp(20),
+        }}>
+        <Text
+          style={{
+            fontSize: fontSize(24),
+            fontFamily: fontFamily.poppins700,
+            color: '#000',
+            lineHeight: hp(30),
+          }}>
+          Top Destinations
+        </Text>
+      </View>
+
+      <View
+        style={{
+          // marginTop: hp(24),
           paddingHorizontal: wp(20),
           flexDirection: 'row',
           justifyContent: 'space-between',
+          alignItems: 'center',
         }}>
         <View>
-          <Text
-            style={{
-              fontSize: fontSize(24),
-              fontFamily: fontFamily.poppins700,
-              color: '#000',
-              lineHeight: hp(30),
-            }}>
-            Top Destinations
-          </Text>
-
           <Text
             style={{
               fontSize: fontSize(24),
@@ -62,16 +69,19 @@ const TopDestinationComponent = () => {
           </Text>
         </View>
 
-        <Text
-          style={{
-            fontSize: fontSize(14),
-            fontFamily: fontFamily.poppins500,
-            color: '#006E2F',
-            alignSelf: 'flex-end',
-            marginBottom: hp(4),
-          }}>
-          View all
-        </Text>
+        <View style={{flexDirection: 'row', alignItems: 'center'}}>
+          <Text
+            style={{
+              fontSize: fontSize(14),
+              fontFamily: fontFamily.poppins700,
+              color: '#006E2F',
+              // alignSelf: 'flex-end',
+              // marginBottom: hp(4),
+            }}>
+            View all
+          </Text>
+          <RightGreenIcon />
+        </View>
       </View>
 
       <View style={{marginHorizontal: wp(20), marginTop: hp(25)}}>

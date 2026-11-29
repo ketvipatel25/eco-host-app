@@ -95,10 +95,28 @@ import DateIcon from './svgIcons/debit.svg';
 import Button from './svgIcons/black_alert.svg';
 import Verify from './svgIcons/visa.svg';
 import CalculationIcon from './svgIcons/cal_icon.svg';
+import NewMainEcoHostIcon from './svgIcons/main_new_eco_host_button.svg';
+import NewSearchIcon from './svgIcons/new_search_icon.svg';
+import FilterIcon from './svgIcons/filter_icon.svg';
+import RightGreenIcon from './svgIcons/right_green_icon.svg';
+import BlackSavedIcon from './svgIcons/black_saved_icon.svg';
+import NewStarGreenIcon from './svgIcons/new_star_green-icon.svg';
+import NewLocationIcon from './svgIcons/new_location_icon.svg';
+import BookButton from './svgIcons/book_button_icon.svg';
+import FarmIcon from './svgIcons/farm_icon.svg';
+import NationalParkIcon from './svgIcons/nation_park_icon.svg';
 export {
   HeartIcon,
+  NewLocationIcon,
+  NewStarGreenIcon,
+  FarmIcon,
+  NationalParkIcon,
+  BookButton,
   CalculationIcon,
   DropDown,
+  BlackSavedIcon,
+  FilterIcon,
+  RightGreenIcon,
   Verify,
   Button,
   AidIcon,
@@ -106,6 +124,7 @@ export {
   FireIcon,
   Right1Icon,
   SafetyIcon,
+  NewSearchIcon,
   TableMeals,
   FruitPacking,
   NatureWalk,
@@ -193,6 +212,7 @@ export {
   PicnicIcon,
   ThumbIcon,
   DateIcon,
+  NewMainEcoHostIcon,
 };
 
 export const images = {

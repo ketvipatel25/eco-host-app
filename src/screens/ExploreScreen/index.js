@@ -1,85 +1,14 @@
-// import React from 'react';
-// import {
-//   View,
-//   Text,
-//   Button,
-//   TouchableOpacity,
-//   ScrollView,
-//   FlatList,
-// } from 'react-native';
-// import {useNavigation} from '@react-navigation/native';
-// import {fontFamily, fontSize} from '../../utils/helpers';
-// import {SafeAreaView} from 'react-native-safe-area-context';
-// import {EcoHostIcon, GreenEcoHostIcon, SearchIcon} from '../../assets';
-// import {colors} from '../../utils/colors';
-// import {hp, wp} from '../../utils/helpers';
-// import FarmToursComponent from '../../components/farmTouseComponent';
-// import TopDestinationComponent from '../../components/topDestinationComponent';
-// export default function HomeScreen() {
-//   const navigation = useNavigation();
-//   return (
-//     <SafeAreaView style={{flex: 1, backgroundColor: 'pink'}}>
-// <View
-//   style={{
-//     marginTop: hp(16),
-//     flexDirection: 'row',
-//     alignItems: 'center',
-//     justifyContent: 'space-between',
-//     paddingLeft: wp(20),
-//     paddingRight: wp(16),
-//   }}>
-//   <GreenEcoHostIcon />
-
-//   <TouchableOpacity
-//     style={{
-//       width: hp(34),
-//       height: hp(34),
-//       borderRadius: hp(24),
-//       backgroundColor: '#F6F6F6',
-//       alignItems: 'center',
-//       justifyContent: 'center',
-//     }}>
-//     <SearchIcon />
-//   </TouchableOpacity>
-// </View>
-
-//       <FlatList
-//         data={[{}]}
-//         renderItem={null}
-//         keyExtractor={(_, index) => index.toString()}
-//         showsVerticalScrollIndicator={false}
-//         contentContainerStyle={{
-//           paddingBottom: hp(100),
-//         }}
-//         ListHeaderComponent={
-//           <>
-//             <FarmToursComponent />
-
-// <View
-//   style={{
-//     width: '100%',
-//     borderWidth: 0.5,
-//     borderColor: '#E0E0E0',
-//     marginTop: hp(24),
-//   }}
-// />
-
-//             <TopDestinationComponent />
-//           </>
-//         }
-//       />
-//     </SafeAreaView>
-//   );
-// }
-
 import React from 'react';
-import {View, Text, FlatList, TouchableOpacity} from 'react-native';
+import {View, Text, FlatList, TouchableOpacity, TextInput} from 'react-native';
 import TopDestinationComponent from '../../components/topDestinationComponent';
 import {hp, wp, fontFamily, fontSize} from '../../utils/helpers';
 import {
   EcoHostIcon,
+  FilterIcon,
   GreenEcoHostIcon,
   LeftIcon,
+  NewMainEcoHostIcon,
+  NewSearchIcon,
   RightIcon,
   SearchIcon,
 } from '../../assets';
@@ -102,27 +31,53 @@ const ExploreScreen = () => {
             paddingLeft: wp(20),
             paddingRight: wp(16),
             width: '100%',
-            height: hp(64),
+            height: hp(49),
             // backgroundColor: 'pink',
           }}>
-          <GreenEcoHostIcon />
+          <NewMainEcoHostIcon />
+        </View>
+
+        <View
+          style={{width: '100%', height: hp(1), backgroundColor: '#BCCBB9'}}
+        />
+
+        <View
+          style={{
+            marginTop: hp(16),
+            // marginBottom: hp(16),
+            flexDirection: 'row',
+            alignItems: 'center',
+            backgroundColor: '#EFF4FF',
+            borderWidth: 1,
+            borderColor: '#BCCBB9',
+            marginHorizontal: wp(20),
+            height: hp(49),
+            borderRadius: wp(25),
+            // backgroundColor: 'pink',
+          }}>
+          <View style={{marginLeft: wp(16)}}>
+            <NewSearchIcon />
+          </View>
 
           <TouchableOpacity
             onPress={() =>
               navigation.navigate('StayStack', {
                 screen: 'SearchScreen',
               })
-            }
-            style={{
-              width: hp(34),
-              height: hp(34),
-              borderRadius: hp(24),
-              backgroundColor: '#F6F6F6',
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}>
-            <SearchIcon />
+            }>
+            <Text
+              style={{
+                marginLeft: wp(15),
+                color: '#6B7280',
+                fontFamilya: fontFamily.poppins400,
+                fontSize: fontSize(16),
+              }}>
+              Search by Location
+            </Text>
           </TouchableOpacity>
+          <View style={{position: 'absolute', right: wp(7)}}>
+            <FilterIcon />
+          </View>
         </View>
 
         <FlatList
@@ -133,7 +88,7 @@ const ExploreScreen = () => {
           contentContainerStyle={{paddingBottom: hp(49)}}
           ListHeaderComponent={
             <>
-              <View style={{marginTop: hp(30)}}>
+              <View style={{marginTop: hp(0)}}>
                 <FarmToursComponent />
               </View>
 
