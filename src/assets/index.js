@@ -105,8 +105,11 @@ import NewLocationIcon from './svgIcons/new_location_icon.svg';
 import BookButton from './svgIcons/book_button_icon.svg';
 import FarmIcon from './svgIcons/farm_icon.svg';
 import NationalParkIcon from './svgIcons/nation_park_icon.svg';
+
+import FilterButton from './svgIcons/filter_button.svg';
 export {
   HeartIcon,
+  FilterButton,
   NewLocationIcon,
   NewStarGreenIcon,
   FarmIcon,

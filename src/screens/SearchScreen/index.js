@@ -9,7 +9,13 @@ import {
 } from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {fontFamily, fontSize, hp, wp} from '../../utils/helpers';
-import {GradientIcon, SearchIcon, TuneIcon} from '../../assets';
+import {
+  FilterButton,
+  GradientIcon,
+  NewSearchIcon,
+  SearchIcon,
+  TuneIcon,
+} from '../../assets';
 import FarmToursComponent from '../../components/farmTouseComponent';
 import {useNavigation, useRoute} from '@react-navigation/native';
 import NewlyAddedComponent from '../../components/newlyAddedComponent';
@@ -54,33 +60,68 @@ const SearchScreen = () => {
     <SafeAreaView style={{backgroundColor: colors.white}}>
       <View
         style={{
-          height: hp(44),
-          borderColor: '#E1E1E1',
-          borderWidth: 1,
-          borderRadius: 25,
-          marginHorizontal: wp(18),
-          marginTop: hp(19),
-          flexDirection: 'row',
+          height: hp(103),
+          // backgroundColor: 'red',
           alignItems: 'center',
-          paddingHorizontal: wp(16),
+          justifyContent: 'center',
+          flexDirection: 'row',
+          // marginHorizontal: wp(20),
         }}>
-        <GradientIcon />
-
-        <TextInput
-          placeholder="Where to?"
-          placeholderTextColor="#3D4A3D"
+        <View
           style={{
-            flex: 1,
-            marginLeft: wp(13),
-            fontFamily: fontFamily.poppins400,
-            fontSize: fontSize(14),
-            color: '#000',
-            paddingVertical: 0, // Android fix
-          }}
-        />
+            borderColor: '#BCCBB9',
+            borderWidth: 1,
+            borderRadius: wp(35),
+            paddingHorizontal: wp(16),
+            width: '100%',
+            justifyContent: 'center',
+            backgroundColor: '#EFF4FF',
+            paddingVertical: hp(8),
+            width: wp(294),
+          }}>
+          <View
+            style={{
+              flexDirection: 'row',
+              alignItems: 'center',
+            }}>
+            <NewSearchIcon />
+
+            <View style={{marginLeft: wp(13)}}>
+              <Text
+                style={{
+                  fontFamily: fontFamily.poppins700,
+                  fontSize: fontSize(12),
+                  color: '#006E2F',
+                }}>
+                Where to?
+              </Text>
+
+              <Text
+                style={{
+                  fontFamily: fontFamily.poppins400,
+                  fontSize: fontSize(14),
+                  color: '#3D4A3D',
+                }}>
+                Gandhinagar, Gujarat
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View style={{marginLeft: wp(16)}}>
+          <FilterButton />
+        </View>
       </View>
 
-      <View style={{marginTop: hp(21)}}>
+      <View
+        style={{
+          width: '100%',
+          borderWidth: hp(1),
+          borderColor: '#BCCBB9',
+          backgroundColor: '#F8F9FF',
+        }}
+      />
+
+      <View style={{marginTop: hp(0)}}>
         <FarmToursComponent selectedTitle={selectedTitle} />
       </View>
 
@@ -137,8 +178,8 @@ const SearchScreen = () => {
               <ImageBackground
                 source={images.jay_farm}
                 imageStyle={{
-                  borderTopLeftRadius: 12,
-                  borderTopRightRadius: 12,
+                  borderTopLeftRadius: wp(12),
+                  borderTopRightRadius: wp(12),
                 }}
                 style={{
                   width: '100%',
@@ -148,8 +189,8 @@ const SearchScreen = () => {
                   style={{
                     width: hp(40),
                     height: hp(40),
-                    borderRadius: 24,
-                    backgroundColor: 'rgba(0, 0, 0, 0.2)',
+                    borderRadius: wp(24),
+                    backgroundColor: '#00000033',
                     alignItems: 'center',
                     justifyContent: 'center',
                     position: 'absolute',
@@ -178,38 +219,48 @@ const SearchScreen = () => {
               </Text>
               <View
                 style={{
+                  width: hp(90),
+                  height: hp(20),
+                  backgroundColor: '#E5EEFF',
+                  justifyContent: 'center',
                   alignItems: 'center',
-                  flexDirection: 'row',
-                  gap: wp(4),
+                  borderRadius: wp(8),
                 }}>
-                <StarIcon
+                <View
                   style={{
-                    includeFontPadding: false,
-                    textAlignVertical: 'center',
-                  }}
-                />
-
-                <Text
-                  style={{
-                    color: '#000',
-                    fontFamily: fontFamily.poppins700,
-                    fontSize: fontSize(12),
-                    includeFontPadding: false,
-                    textAlignVertical: 'center',
+                    alignItems: 'center',
+                    flexDirection: 'row',
+                    gap: wp(4),
                   }}>
-                  {item.rating}
-                </Text>
+                  <StarIcon
+                    style={{
+                      includeFontPadding: false,
+                      textAlignVertical: 'center',
+                    }}
+                  />
 
-                <Text
-                  style={{
-                    color: '#000',
-                    fontFamily: fontFamily.poppins700,
-                    fontSize: fontSize(12),
-                    includeFontPadding: false,
-                    textAlignVertical: 'center',
-                  }}>
-                  ({item.reviews})
-                </Text>
+                  <Text
+                    style={{
+                      color: '#000',
+                      fontFamily: fontFamily.poppins700,
+                      fontSize: fontSize(12),
+                      includeFontPadding: false,
+                      textAlignVertical: 'center',
+                    }}>
+                    {item.rating}
+                  </Text>
+
+                  <Text
+                    style={{
+                      color: '#000',
+                      fontFamily: fontFamily.poppins400,
+                      fontSize: fontSize(12),
+                      includeFontPadding: false,
+                      textAlignVertical: 'center',
+                    }}>
+                    ({item.reviews})
+                  </Text>
+                </View>
               </View>
             </View>
             <Text
@@ -259,7 +310,7 @@ const SearchScreen = () => {
                 activeOpacity={0.6}
                 onPress={() => navigation.navigate('BookScreen')}
                 style={{
-                  width: hp(81),
+                  width: hp(113),
                   height: hp(32),
                   backgroundColor: '#006E2F',
                   borderRadius: 25,
@@ -272,7 +323,7 @@ const SearchScreen = () => {
                     fontFamily: fontFamily.poppins400,
                     fontSize: fontSize(12),
                   }}>
-                  Book
+                  Book Now
                 </Text>
               </TouchableOpacity>
             </View>
