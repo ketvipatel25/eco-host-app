@@ -119,7 +119,14 @@ import GreyStar from './svgIcons/grey_star.svg';
 import GreenStarIcon from './svgIcons/green_star_icon.svg';
 import ShowEcoHostButton from './svgIcons/show_eco_host_button.svg';
 import ClearAllButton from './svgIcons/clear_all_button.svg';
+import CreateNewWishlistButton from './svgIcons/create_new_wishlist_button.svg';
+import GreySearch from './svgIcons/grey_search.svg';
+import BlackEcoHost from './svgIcons/black_eco_host.svg';
+import DropIcon from './svgIcons/drop_icon.svg';
 export {
+  GreySearch,
+  BlackEcoHost,
+  DropIcon,
   HeartIcon,
   InputBorderIcon,
   VegetableIcon,
@@ -241,6 +248,7 @@ export {
   DateIcon,
   NewMainEcoHostIcon,
   CrossIcon,
+  CreateNewWishlistButton,
 };
 
 export const images = {
@@ -252,6 +260,7 @@ export const images = {
   top_image: require('./images/top1_image.png'),
   pagination_image: require('./images/pagination1_image.png'),
   white_image: require('./images/pagination2_image.png'),
+  profile_image: require('./images/profile_image1.png'),
   top22_image: require('./images/topsmall_image.png'),
   gujarat_image: require('./images/gujarat1_image.png'),
   jay_farm: require('./images/jay_farm_image.png'),

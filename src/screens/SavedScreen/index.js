@@ -1,11 +1,22 @@
 import React from 'react';
-import {View, Text, Button, Image, TouchableOpacity} from 'react-native';
+import {
+  View,
+  Text,
+  Button,
+  Image,
+  TouchableOpacity,
+  ScrollView,
+} from 'react-native';
 import {useNavigation} from '@react-navigation/native';
 import {fontFamily, fontSize, hp, wp} from '../../utils/helpers';
 import {SafeAreaView} from 'react-native-safe-area-context';
 import {Touchable} from '../../utils/helpers';
 import {FlatList} from 'react-native';
-import {images} from '../../assets';
+import {
+  CreateNewWishlistButton,
+  images,
+  NewMainEcoHostIcon,
+} from '../../assets';
 export default function SavedScreen() {
   const navigation = useNavigation();
   const collections = [
@@ -61,171 +72,293 @@ export default function SavedScreen() {
 
   return (
     <SafeAreaView style={{backgroundColor: '#fff'}}>
-      {/* <View style={{marginTop: hp(20), marginHorizontal: wp(16)}}>
-        <Text
-          style={{
-            fontSize: fontSize(18),
-            fontFamily: fontFamily.poppins700,
-            color: '#0B1C30',
-          }}>
-          My Wishlist
-        </Text>
-      </View> */}
-
       <View
         style={{
           // width: '100%',
-          height: hp(64),
-          backgroundColor: '#FFFFFF',
-          // marginTop: hp(20),
-          marginHorizontal: wp(16),
-          // alignItems: 'center',
-          justifyContent: 'center',
+          height: hp(89),
+          backgroundColor: '#F8F9FF',
+          paddingHorizontal: wp(20),
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          flexDirection: 'row',
         }}>
-        <Text
-          style={{
-            fontSize: fontSize(18),
-            fontFamily: fontFamily.poppins700,
-            color: '#0B1C30',
-          }}>
-          My Wishlist
-        </Text>
+        <NewMainEcoHostIcon />
+
+        <View>
+          <Image
+            source={images.profile_image}
+            style={{width: hp(38), height: hp(38)}}
+          />
+        </View>
       </View>
 
-      <FlatList
-        data={collections}
-        numColumns={2}
-        keyExtractor={item => item.id}
-        contentContainerStyle={{paddingBottom: hp(60)}}
-        columnWrapperStyle={{
-          marginTop: hp(21),
-          paddingHorizontal: wp(16),
-          // justifyContent: 'space-between',
-          gap: wp(29),
-        }}
-        renderItem={({item}) =>
-          item.type === 'grid' ? (
-            // <TouchableOpacity
-            //   activeOpacity={0.7}
-            //   onPress={() =>
-            //     navigation.navigate('SavedStack', {
-            //       screen: 'MyFavouriteFarms',
-            //     })
-            //   }>
-            <View>
-              <View style={{flexDirection: 'row'}}>
-                <TouchableOpacity
-                  activeOpacity={0.7}
-                  onPress={() =>
-                    navigation.navigate('SavedStack', {
-                      screen: 'MyFavouriteFarms',
-                    })
-                  }>
-                  <Image
-                    source={images.jayfarm_image}
-                    style={{width: wp(80.67), height: hp(80.64)}}
-                  />
-                </TouchableOpacity>
+      <View
+        style={{width: '100%', height: hp(1), backgroundColor: '#BCCBB9'}}
+      />
 
-                <TouchableOpacity
-                  activeOpacity={0.7}
-                  onPress={() =>
-                    navigation.navigate('SavedStack', {
-                      screen: 'MyFavouriteFarms',
-                    })
-                  }>
-                  <Image
-                    source={images.jayfarm2_image}
-                    style={{width: wp(80.67), height: hp(80.64)}}
-                  />
-                </TouchableOpacity>
-              </View>
+      <ScrollView
+        // style={{flex: 1}}
+        contentContainerStyle={{paddingBottom: hp(70)}}
+        showsVerticalScrollIndicator={false}>
+        <View style={{marginLeft: wp(20), marginTop: hp(40)}}>
+          <Text
+            style={{
+              color: '#0B1C30',
+              fontSize: fontSize(24),
+              fontFamily: fontFamily.poppins700,
+            }}>
+            My Wishlist
+          </Text>
 
-              <View style={{flexDirection: 'row'}}>
-                <TouchableOpacity
-                  activeOpacity={0.7}
-                  onPress={() =>
-                    navigation.navigate('SavedStack', {
-                      screen: 'MyFavouriteFarms',
-                    })
-                  }>
-                  <Image
-                    source={images.jay3_image}
-                    style={{width: wp(80.67), height: hp(80.64)}}
-                  />
-                </TouchableOpacity>
+          <Text
+            style={{
+              color: '#3D4A3D',
+              fontSize: fontSize(15),
+              fontFamily: fontFamily.poppins400,
+            }}>
+            Curated collections of your favorite sustainable retreats and scenic
+            escapes.
+          </Text>
 
-                <TouchableOpacity
-                  activeOpacity={0.7}
-                  onPress={() =>
-                    navigation.navigate('SavedStack', {
-                      screen: 'MyFavouriteFarms',
-                    })
-                  }>
-                  <Image
-                    source={images.jay4_image}
-                    style={{width: wp(80.67), height: hp(80.64)}}
-                  />
-                </TouchableOpacity>
-              </View>
+          <View style={{marginTop: hp(30), marginBottom: hp(10)}}>
+            <CreateNewWishlistButton />
+          </View>
+        </View>
 
-              <View style={{marginTop: hp(13)}}>
-                <Text
-                  style={{
-                    fontSize: fontSize(14),
-                    fontFamily: fontFamily.poppins400,
-                    color: '#0B1C30',
-                  }}>
-                  {item.title}
-                </Text>
-
-                <Text
-                  style={{
-                    fontSize: fontSize(13),
-                    fontFamily: fontFamily.poppins400,
-                    color: '#898989',
-                  }}>
-                  {item.count}
-                </Text>
-              </View>
-            </View>
-          ) : (
-            // </TouchableOpacity>
-            <TouchableOpacity
-              activeOpacity={0.7}
-              onPress={() => navigation.navigate('MyFavouriteFarms')}>
+        <View
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginHorizontal: wp(20),
+          }}>
+          <TouchableOpacity
+            onPress={() => {
+              navigation.navigate('SavedStack', {
+                screen: 'MyFavouriteFarms',
+              });
+            }}
+            style={{
+              width: wp(167),
+              height: hp(263),
+              borderColor: '#BCCBB9',
+              borderWidth: 1,
+              borderRadius: wp(12),
+              // marginHorizontal: wp(20),
+            }}>
+            <View
+              style={{
+                width: wp(165),
+                height: hp(165),
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                flexDirection: 'row',
+              }}>
               <Image
-                source={item.image}
+                source={images.jay_farm}
                 style={{
-                  width: wp(163),
-                  height: hp(163),
-                  borderRadius: 16,
+                  width: wp(70),
+                  height: hp(70),
+                  borderTopLeftRadius: wp(8),
+                  borderTopRightRadius: wp(8),
                 }}
               />
+              <Image
+                source={images.jay_farm}
+                style={{
+                  width: wp(70),
+                  height: hp(70),
+                  borderTopLeftRadius: wp(8),
+                  borderTopRightRadius: wp(8),
+                }}
+              />
+            </View>
 
-              <View style={{marginTop: hp(13)}}>
-                <Text
-                  style={{
-                    fontSize: fontSize(14),
-                    fontFamily: fontFamily.poppins400,
-                    color: '#0B1C30',
-                  }}>
-                  {item.title}
-                </Text>
+            <View
+              style={{
+                marginTop: hp(16),
+                marginLeft: wp(16),
+                marginBottom: hp(36),
+              }}>
+              <Text
+                style={{
+                  fontSize: fontSize(15),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#0B1C30',
+                }}>
+                My Favourite Farms
+              </Text>
 
-                <Text
-                  style={{
-                    fontSize: fontSize(13),
-                    fontFamily: fontFamily.poppins400,
-                    color: '#898989',
-                  }}>
-                  {item.count}
-                </Text>
-              </View>
-            </TouchableOpacity>
-          )
-        }
-      />
+              <Text
+                style={{
+                  fontSize: fontSize(13),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#3D4A3D',
+                  marginTop: hp(4),
+                }}>
+                8 saved
+              </Text>
+            </View>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={{
+              width: wp(167),
+              // height: hp(263),
+              borderColor: '#BCCBB9',
+              borderWidth: 1,
+              borderRadius: wp(12),
+              marginHorizontal: wp(20),
+            }}>
+            <Image
+              source={images.jay_farm}
+              style={{
+                width: wp(165),
+                height: hp(165),
+                borderTopLeftRadius: wp(12),
+                borderTopRightRadius: wp(12),
+              }}
+            />
+
+            <View
+              style={{
+                marginTop: hp(16),
+                marginLeft: wp(16),
+                marginBottom: hp(36),
+              }}>
+              <Text
+                style={{
+                  fontSize: fontSize(15),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#0B1C30',
+                }}>
+                Mountain Cabins
+              </Text>
+
+              <Text
+                style={{
+                  fontSize: fontSize(13),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#3D4A3D',
+                  marginTop: hp(4),
+                }}>
+                8 saved
+              </Text>
+            </View>
+          </TouchableOpacity>
+        </View>
+
+        <View
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginHorizontal: wp(20),
+            paddingTop: hp(16),
+          }}>
+          <TouchableOpacity
+            onPress={() => {
+              navigation.navigate('SavedStack', {
+                screen: 'MyFavouriteFarms',
+              });
+            }}
+            style={{
+              width: wp(167),
+              // height: hp(263),
+              borderColor: '#BCCBB9',
+              borderWidth: 1,
+              borderRadius: wp(12),
+              // marginHorizontal: wp(20),
+            }}>
+            <Image
+              source={images.jay_farm}
+              style={{
+                width: wp(165),
+                height: hp(165),
+                borderTopLeftRadius: wp(12),
+                borderTopRightRadius: wp(12),
+              }}
+            />
+
+            <View
+              style={{
+                marginTop: hp(16),
+                marginLeft: wp(16),
+                marginBottom: hp(36),
+              }}>
+              <Text
+                style={{
+                  fontSize: fontSize(15),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#0B1C30',
+                }}>
+                Lakeside Sanctuaries
+              </Text>
+
+              <Text
+                style={{
+                  fontSize: fontSize(13),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#3D4A3D',
+                  marginTop: hp(4),
+                }}>
+                8 saved
+              </Text>
+            </View>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            onPress={() => {
+              navigation.navigate('SavedStack', {
+                screen: 'MyFavouriteFarms',
+              });
+            }}
+            style={{
+              width: wp(167),
+              // height: hp(263),
+              borderColor: '#BCCBB9',
+              borderWidth: 1,
+              borderRadius: wp(12),
+              marginHorizontal: wp(20),
+            }}>
+            <Image
+              source={images.jay_farm}
+              style={{
+                width: wp(165),
+                height: hp(165),
+                borderTopLeftRadius: wp(12),
+                borderTopRightRadius: wp(12),
+              }}
+            />
+
+            <View
+              style={{
+                marginTop: hp(16),
+                marginLeft: wp(16),
+                marginBottom: hp(36),
+              }}>
+              <Text
+                style={{
+                  fontSize: fontSize(15),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#0B1C30',
+                }}>
+                Lakeside Sanctuaries
+              </Text>
+
+              <Text
+                style={{
+                  fontSize: fontSize(13),
+                  fontFamily: fontFamily.poppins400,
+                  color: '#3D4A3D',
+                  marginTop: hp(4),
+                }}>
+                8 saved
+              </Text>
+            </View>
+          </TouchableOpacity>
+        </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
