@@ -107,9 +107,11 @@ const SearchScreen = () => {
             </View>
           </View>
         </View>
-        <View style={{marginLeft: wp(16)}}>
+        <TouchableOpacity
+          style={{marginLeft: wp(16)}}
+          onPress={() => navigation.navigate('FilterScreen')}>
           <FilterButton />
-        </View>
+        </TouchableOpacity>
       </View>
 
       <View
@@ -172,7 +174,7 @@ const SearchScreen = () => {
               borderWidth: 1,
               marginTop: hp(24),
               marginHorizontal: wp(20),
-              borderRadius: 12,
+              borderRadius: wp(12),
             }}>
             <View style={{}}>
               <ImageBackground

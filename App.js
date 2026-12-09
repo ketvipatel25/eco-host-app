@@ -20,6 +20,7 @@ import CurrencyScreen from './src/screens/CurrencyScreen';
 import HelpandSupportScreen from './src/screens/HelpandSupportScreen';
 import BookingIssueScreen from './src/screens/BookingIssueScreen';
 import FullDetailsScreen from './src/screens/FulllDetailsScreen';
+import FilterScreen from './src/screens/FilterScreen';
 const Stack = createNativeStackNavigator();
 
 export default function AppNavigator() {
@@ -64,6 +65,7 @@ export default function AppNavigator() {
             name="FullDetailsScreen"
             component={FullDetailsScreen}
           />
+          <Stack.Screen name="FilterScreen" component={FilterScreen} />
         </Stack.Navigator>
       </NavigationContainer>
     </SafeAreaProvider>

@@ -105,14 +105,38 @@ import NewLocationIcon from './svgIcons/new_location_icon.svg';
 import BookButton from './svgIcons/book_button_icon.svg';
 import FarmIcon from './svgIcons/farm_icon.svg';
 import NationalParkIcon from './svgIcons/nation_park_icon.svg';
-
+import FilterFarmIcon from './svgIcons/filter_farm_icon.svg';
 import FilterButton from './svgIcons/filter_button.svg';
+import CrossIcon from './svgIcons/cross_icon.svg';
+import Eco_Credentials from './svgIcons/Eco_Credentials.svg';
+import SolarIcon from './svgIcons/solar_icon.svg';
+import GreenCheckBox from './svgIcons/green_checkbox.svg';
+import ZeroWasteIcon from './svgIcons/zero_waste_icon.svg';
+import VegetableIcon from './svgIcons/vegetable_icon.svg';
+import InputBorderIcon from './svgIcons/input_border_icon.svg';
+import WaterIcon from './svgIcons/water_icon.svg';
+import GreyStar from './svgIcons/grey_star.svg';
+import GreenStarIcon from './svgIcons/green_star_icon.svg';
+import ShowEcoHostButton from './svgIcons/show_eco_host_button.svg';
+import ClearAllButton from './svgIcons/clear_all_button.svg';
 export {
   HeartIcon,
+  InputBorderIcon,
+  VegetableIcon,
+  ZeroWasteIcon,
   FilterButton,
+  ClearAllButton,
+  ShowEcoHostButton,
+  GreenStarIcon,
+  GreenCheckBox,
+  WaterIcon,
+  Eco_Credentials,
+  GreyStar,
   NewLocationIcon,
+  SolarIcon,
   NewStarGreenIcon,
   FarmIcon,
+  FilterFarmIcon,
   NationalParkIcon,
   BookButton,
   CalculationIcon,
@@ -216,6 +240,7 @@ export {
   ThumbIcon,
   DateIcon,
   NewMainEcoHostIcon,
+  CrossIcon,
 };
 
 export const images = {
