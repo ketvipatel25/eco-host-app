@@ -123,10 +123,15 @@ import CreateNewWishlistButton from './svgIcons/create_new_wishlist_button.svg';
 import GreySearch from './svgIcons/grey_search.svg';
 import BlackEcoHost from './svgIcons/black_eco_host.svg';
 import DropIcon from './svgIcons/drop_icon.svg';
+import InboxMainIcon from './svgIcons/inbox_main_icon.svg';
+import BlackFilterIcon from './svgIcons/black_filer_icon.svg';
 export {
   GreySearch,
+  // BlackAlert,
+  BlackFilterIcon,
   BlackEcoHost,
   DropIcon,
+  InboxMainIcon,
   HeartIcon,
   InputBorderIcon,
   VegetableIcon,

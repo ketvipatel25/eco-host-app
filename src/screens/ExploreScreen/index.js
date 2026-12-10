@@ -75,9 +75,11 @@ const ExploreScreen = () => {
               Search by Location
             </Text>
           </TouchableOpacity>
-          <View style={{position: 'absolute', right: wp(7)}}>
+          <TouchableOpacity
+            onPress={() => navigation.navigate('FilterScreen')}
+            style={{position: 'absolute', right: wp(7)}}>
             <FilterIcon />
-          </View>
+          </TouchableOpacity>
         </View>
 
         <FlatList
